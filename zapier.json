@@ -1,0 +1,13 @@
+{
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "title": { "type": "string" },
+      "description": { "type": "string" },
+      "responsible": { "type": ["string", "null"] },
+      "due": { "type": ["string", "null"] }
+    },
+    "required": ["title", "description", "responsible", "due"]
+  }
+}
